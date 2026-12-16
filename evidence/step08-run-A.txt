@@ -1,0 +1,22 @@
+[ 1/20] t1 none 0.0 cos 0.96 judge 4 OK
+[ 2/20] t1 char 0.2 cos 0.90 judge 1 FAIL
+[ 3/20] t1 char 0.4 cos 0.46 judge 1 FAIL
+[ 4/20] t1 word 0.2 cos 0.59 judge 1 FAIL
+[ 5/20] t1 word 0.4 cos 0.21 judge 1 FAIL
+[ 6/20] t2 none 0.0 cos 0.96 judge 3 OK
+[ 7/20] t2 char 0.2 cos 0.71 judge 1 FAIL
+[ 8/20] t2 char 0.4 cos 0.72 judge 1 FAIL
+[ 9/20] t2 word 0.2 cos 0.62 judge 1 FAIL
+[10/20] t2 word 0.4 cos 0.56 judge 1 FAIL
+[11/20] t3 none 0.0 cos 0.29 judge 1 FAIL
+[12/20] t3 char 0.2 cos 0.73 judge 3 FAIL
+[13/20] t3 char 0.4 cos 0.47 judge 1 FAIL
+[14/20] t3 word 0.2 cos 0.37 judge 1 FAIL
+[15/20] t3 word 0.4 cos 0.43 judge 1 FAIL
+[16/20] t4 none 0.0 cos 0.92 judge 3 OK
+[17/20] t4 char 0.2 cos 0.79 judge 2 FAIL
+[18/20] t4 char 0.4 cos 0.63 judge 1 FAIL
+[19/20] t4 word 0.2 cos 0.41 judge 1 FAIL
+[20/20] t4 word 0.4 cos 0.39 judge 1 FAIL
+saved results/A.csv - runs/log-A.jsonl
+80 calls - 75k tokens in - 29.8k out - $0.17 - 1m39s
