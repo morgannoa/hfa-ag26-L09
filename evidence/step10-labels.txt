@@ -1,0 +1,11 @@
+r01 no claude-opus-5-5
+r02 no claude-opus-5-5
+r03 no claude-opus-5-5
+r04 no claude-opus-5-5
+r05 no claude-opus-5-5
+r06 no claude-opus-5-5
+r07 no claude-opus-5-5
+r08 no claude-opus-5-5
+r09 no claude-opus-5-5
+r10 no claude-opus-5-5
+cost $0.085

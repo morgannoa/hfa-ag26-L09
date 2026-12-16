@@ -1,0 +1,2 @@
+yes: ['A t1-none-0', 'A t4-none-0', 'B t1-none-0']
+rows 40 cost $0.299

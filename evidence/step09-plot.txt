@@ -1,0 +1,6 @@
+A char cosine_sim       0.78  0.78  0.57
+A char levenshtein_sim  0.62  0.64  0.50
+A char judge_score / 5  0.55  0.35  0.20
+A word cosine_sim       0.78  0.50  0.40
+A word levenshtein_sim  0.62  0.59  0.43
+A word judge_score / 5  0.55  0.20  0.20

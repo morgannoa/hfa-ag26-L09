@@ -1,0 +1,3 @@
+final English vs. original   levenshtein   cosine
+Final English (blind)              0.680    0.928
+final English (same session)       0.685    0.936

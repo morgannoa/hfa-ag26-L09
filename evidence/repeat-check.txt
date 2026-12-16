@@ -1,0 +1,3 @@
+A t3-none-0   original run: COLLAPSED | 5 replays: 5 ok, 0 collapsed
+B t3-char-20  original run: COLLAPSED | 5 replays: 5 ok, 0 collapsed
+B t1-char-40  original run: COLLAPSED | 5 replays: 0 ok, 5 collapsed
