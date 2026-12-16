@@ -1,0 +1,8 @@
+Run the translation loop on texts/t1.txt with sub-agents:
+1. give the text to translator-fr
+2. give ONLY its French output to translator-he
+3. give ONLY the Hebrew output to translator-en
+Never show the original to translator-he or translator-en.
+Save runs/t1-loop.md with 4 sections: original, French,
+Hebrew, final English (blind).
+Use the Agent tool with subagent_type translator-fr (then translator-he, translator-en). Paste the text itself into each sub-agent prompt, never a file path. Copy each sub-agent's answer into the file exactly as returned.

@@ -1,0 +1,4 @@
+Now translate the Hebrew version back to English YOURSELF,
+in this session. Append it to runs/t1-loop.md as
+"final English (same session)". Then list every
+difference between the two finals and the original.
