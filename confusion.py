@@ -62,7 +62,9 @@ def main():
         raise SystemExit("fill human_kept with yes/no in results/human.csv first")
     who = ", ".join(sorted({r["labelled_by"] for r in sheet}))
     is_human = who == "human"
-    note = ("Labels: a human, blind to the scores." if is_human else
+    note = ("The 10-row sheet was labelled by a human, but **not blind**: the labeller had already seen an AI "
+            "assistant's suggested labels, and all ten answers match them. The results were already published. "
+            "The supplement of 40 loops was labelled by a model, not by a human." if is_human else
             f"**These are not human labels.** They were given by a stand-in model ({who}), blind to every "
             "score. The numbers show how far the judge agrees with another model, not with a person.")
     groups = [(f"The prescribed sheet: {len(sheet)} rows of A.csv (seed 1, 2 per noise condition)", both(sheet))]
@@ -72,7 +74,7 @@ def main():
     (RES / "confusion.md").write_text(
         f"# Confusion matrices (positive = meaning kept)\n\n{note}\n\n" +
         "\n\n".join(f"## {title}\n\n{table(pairs)}" for title, pairs in groups) +
-        "\n\n`n/a` = division by zero. On a sheet with no \"yes\" label, recall has nothing to measure.\n",
+        "\n\n`n/a` = division by zero (no row to measure).\n",
         encoding="utf-8")
     fig, axes = plt.subplots(2, 2, figsize=(10, 9), facecolor="white")
     for line, (title, pairs) in zip(axes, groups):
@@ -91,8 +93,9 @@ def main():
             size = c["TP"] + c["FP"] + c["FN"] + c["TN"]
             ax.set_title(f"{name}, n = {size}\naccuracy {c['acc']}, precision {c['prec']}, recall {c['rec']}",
                          fontsize=11, color="#191919", loc="left")
-    source = "human labels" if is_human else f"stand-in labels from {who}, not a human"
-    fig.suptitle(f"Judging the judges. Reference: {source}\nTop: the 10-row sheet. Bottom: all 40 loops.",
+    source = "human labels, not blind" if is_human else f"stand-in labels from {who}, not a human"
+    fig.suptitle(f"Judging the judges\nTop: the 10-row sheet, {source}.\n"
+                 f"Bottom: all 40 loops, stand-in labels from {others}, not a human.",
                  x=0.02, ha="left", fontsize=13, fontweight="bold", color="#191919")
     fig.tight_layout(rect=(0, 0, 1, 0.97), h_pad=2.5)
     fig.savefig(RES / "confusion.png", dpi=140)

@@ -8,8 +8,8 @@ Fills human_kept in results/human.csv with a blind model labeller and writes who
 `labelled_by` column. One fresh `claude -p` per row. The labeller (opus) is neither the judge (sonnet)
 nor the translators (haiku), and it never sees a score, a metric, the noise level or the judge's rubric.
 
-To replace it with a real person: type yes/no in human_kept, write `human` in labelled_by,
-then run `uv run confusion.py`.
+This was the first pass. results/human.csv has since been relabelled by a person (labelled_by = human);
+the model's answers for the same rows are kept in evidence/step10-labels.txt and results/labels_all.csv.
 """
 import csv
 import re
